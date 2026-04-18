@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.portfolio-header {
+  height: 300px;
+  background: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.title-box {
+  border: 3px solid black;
+  padding: 10px 30px;
+  background-color: rgba(255,255,255,0.6);
+}
+
+.title-box h2 {
+  margin: 0;
+  letter-spacing: 5px;
+}
+
+.portfolio-nav {
+  background: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 15px 0;
+}
+
+.portfolio-nav span {
+  margin: 0 20px;
+  cursor: pointer;
+  position: relative;
+}
+
+.portfolio-nav .active {
+  color: white;
+}
+
+.portfolio-nav .active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 100%;
+  height: 2px;
+  background: white;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.more {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin: 0;
+}

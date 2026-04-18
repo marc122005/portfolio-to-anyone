@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main{
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background-color: #D7D7D7;
+    z-index: 1;
+}
+.blackcross{
+    position: absolute;
+    width: 60%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 1);
+    transform-origin: center;
+    z-index: -3;
+    right: 0;
+    clip-path: polygon(20% 0, 100% 0, 100% 100%, 0% 100%);
+    
+}
+.person{
+    width: 500px;
+    z-index: 2;
+}
+.right{
+    position: relative;
+    z-index: 6;
+}
+.right  a {
+    margin-top: 20px;
+    margin-right: 20px;
+    background-color:#c4c4c4;
+    color: black;
+    padding: 5px;
+    border-radius: 5px;
+}
+.right  i{
+    font-size: 20px;
+    color: white;
+}

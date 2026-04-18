@@ -1,0 +1,35 @@
+.navcolor{
+    background-color: black;
+    position: fixed;
+    z-index: 5;
+    color: white;
+}
+.navbar-brand{
+    color: white;
+    font-size: 20px;
+    z-index: 6;
+    position: relative;
+}
+.navcolor .nav-link{
+    color: white;
+    font-size: 16px;
+    z-index: 6;
+    position: relative;
+    transition: 2s;
+}
+.navcolor .nav-link:hover{
+    color: #c4c4c4;
+}
+.navcolor .nav-link::after{
+    content: '';
+    position: absolute;
+    display: block;
+    width: 0;
+    height: 3px;
+    background-color: #c4c4c4;
+    transition: width 0.3s ease-in-out;
+}
+.navcolor .nav-link:hover::after{
+    color: #c4c4c4;
+    width: 100%;
+}
